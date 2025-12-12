@@ -85,16 +85,20 @@ ALPHAVANTAGE_API_KEY="your_alphavantage_key"
 OPENAI_API_KEY="your_openai_key"
 ```
 
-### 3. Initialize with Xpander
+### 3. Load Template in Xpander
+
+Visit the [template page](https://app.xpander.ai/templates/3787c581-4536-45b2-8ae9-a9ef9294ae02) and import it to your Xpander account. This will automatically set up the agent configuration.
+
+### 4. Run Locally
+
+Install the Xpander CLI:
 
 ```bash
 npm install -g xpander-cli
 xpander login
-xpander agent new
-xpander agent init
 ```
 
-### 4. Run Locally
+Then run the agent:
 
 ```bash
 python xpander_handler.py
