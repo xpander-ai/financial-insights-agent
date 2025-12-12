@@ -15,6 +15,8 @@ This agent leverages OpenAI's GPT-5.2 with high reasoning effort and the Alpha V
 
 ## What This Agent Can Do
 
+### Financial Analysis
+
 Ask this agent questions like:
 
 - "Analyze the current situation of AAPL stock and suggest entry points"
@@ -24,6 +26,12 @@ Ask this agent questions like:
 - "What sectors are showing strength in the current market?"
 - "Analyze the earnings trends for semiconductor stocks"
 
+### Additional Capabilities
+
+- **Daily Market Reports**: Automatically send email reports with market intelligence, watchlist performance, and momentum indicators
+- **Visual Content**: Generate custom financial charts and infographics using the nano-banana image generation tool
+- **Automated Notifications**: Schedule recurring analysis reports and alerts based on market conditions
+
 ## Architecture
 
 This agent uses:
@@ -32,6 +40,11 @@ This agent uses:
 2. **Xpander Platform**: Handles storage, events, and task management for long-running operations
 3. **OpenAI GPT-5.2**: High reasoning effort model for deep financial analysis
 4. **Agno Framework**: Agent orchestration and tool integration
+5. **Built-in Tools**:
+   - **Send Email**: Automated email reports and notifications
+   - **nano-banana**: AI image generation for custom charts and visualizations
+   - **Code Interpreter**: Python execution for complex calculations
+   - **Sleep**: Scheduled tasks and delayed operations
 
 ## Files Structure
 
@@ -141,6 +154,8 @@ docker run --env-file .env financial-insights-agent
 
 ## Example Output
 
+### Stock Analysis
+
 When you ask: "How would you summarize the current situation of QQQ stock, and based on that analysis, what buy entry levels or conditions would make the most sense for an investor considering a position now?"
 
 The agent provides:
@@ -150,6 +165,17 @@ The agent provides:
 3. **Market Context**: Valuation relative to historical averages
 4. **Entry Strategy**: Specific price levels and conditions for optimal entry
 5. **Risk Assessment**: Considerations based on current market positioning
+
+### Daily Market Reports
+
+The agent can automatically generate and email comprehensive daily reports featuring:
+
+- **Major Market Trends**: Key themes and developments (e.g., AI Infrastructure Supercycle)
+- **Watchlist Performance**: Track your portfolio with price, change, and momentum indicators
+- **Technical Signals**: Bullish crossovers, bearish signals, and neutral positions
+- **Professional Formatting**: Clean, executive-ready reports with charts and visualizations
+
+![Daily Market Report Example](assets/daily-market-report.png)
 
 ## Platform Benefits
 
