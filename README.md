@@ -1,4 +1,38 @@
+<h3 align="center">
+  <a name="readme-top"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/Purple%20Logo%20White%20text.png">
+    <img
+      src="images/Purple%20Logo%20Black%20Text.png"
+      style="max-width: 100%; height: auto; width: auto; max-height: 170px;"
+      alt="xpander.ai Logo"
+    >
+  </picture>
+</h3>
+
+<div align="center">
+  <h3>
+    <font size="7">⚡️ Build, run, and ship agents — any framework, anywhere</font>
+  </h3>
+  <p>
+    💬 Chat • 🧪 Workbench • 🏗️ AgentOS • 🗄️ DB • 🚦 CI/CD • 🔐 Self-Hosted • 🧑‍💻 Full code access
+  </p>
+</div>
+
+<div align="center">
+  <a href="https://pepy.tech/projects/xpander-sdk"><img src="https://static.pepy.tech/badge/xpander-sdk/month" alt="xpander-sdk downloads"></a>
+  <a href="https://github.com/xpander-ai/xpander.ai/blob/main/LICENSE"><img src="https://img.shields.io/github/license/xpander-ai/xpander.ai" alt="License"></a>
+  <a href="https://pypi.org/project/xpander-sdk"><img src="https://img.shields.io/pypi/v/xpander-sdk" alt="PyPI Version"></a>
+  <a href="https://npmjs.com/package/xpander-sdk"><img src="https://img.shields.io/npm/v/xpander-sdk" alt="NPM Version"></a>
+  <a href="https://app.xpander.ai"><img src="https://img.shields.io/badge/platform-login-30a46c" alt="Platform Login"></a>
+</div>
+
+---
+
 # Financial Insights Specialist Agent
+
+![nano-banana generated financial visualization](images/nano-banana-example.jpg)
+
 
 An advanced AI agent for comprehensive financial market analysis, built with [Agno framework](https://github.com/xpander-ai/agno) and [xpander.ai platform](https://xpander.ai).
 
@@ -42,9 +76,16 @@ This agent uses:
 4. **Agno Framework**: Agent orchestration and tool integration
 5. **Built-in Tools**:
    - **Send Email**: Automated email reports and notifications
-   - **nano-banana**: AI image generation for custom charts and visualizations
+   - **[nano-banana](https://github.com/xpander-ai/nano-banana)**: AI image generation for custom charts and visualizations
    - **Code Interpreter**: Python execution for complex calculations
    - **Sleep**: Scheduled tasks and delayed operations
+
+Use cases:
+
+- Generate custom stock charts with technical indicators
+- Create infographics for earnings reports
+- Visualize portfolio allocation and performance
+- Design branded financial presentations
 
 ## Files Structure
 
@@ -54,6 +95,8 @@ This agent uses:
 - [.env.example](.env.example) - Template for environment variables
 - [Makefile](Makefile) - Development commands
 - [LICENSE](LICENSE) - MIT License
+- [assets/](assets/) - Screenshots and examples
+- [images/](images/) - Logos and branding
 
 ## Prerequisites
 
@@ -91,7 +134,7 @@ XPANDER_API_KEY="your_xpander_api_key"
 XPANDER_ORGANIZATION_ID="your_org_id"
 XPANDER_AGENT_ID="your_agent_id"
 
-# Alpha Vantage (get from alphavantage.co/support/#api-key)
+# Alpha Vantage (get your FREE key from alphavantage.co/support/#api-key)
 ALPHAVANTAGE_API_KEY="your_alphavantage_key"
 
 # OpenAI (required for GPT-5.2)
@@ -134,29 +177,13 @@ docker build . -t financial-insights-agent
 docker run --env-file .env financial-insights-agent
 ```
 
-## Core Dependencies
-
-### Production
-
-- **agno[all]**: AI agent framework with full feature set
-- **xpander-sdk[agno]**: Xpander platform SDK with Agno integration
-- **openai**: OpenAI API client (GPT-5.2 support)
-- **mcp**: Model Context Protocol for Alpha Vantage integration
-- **python-dotenv**: Environment variable management
-- **aioboto3**: AWS services integration (optional)
-- **anthropic**, **fireworks-ai**, **google-genai**: Alternative AI providers (optional)
-
-### Development
-
-- **black**: Code formatting (2-space indent)
-- **flake8**: Linting and code quality
-- **mypy**: Static type checking
-
 ## Example Output
 
 ### Stock Analysis
 
 When you ask: "How would you summarize the current situation of QQQ stock, and based on that analysis, what buy entry levels or conditions would make the most sense for an investor considering a position now?"
+
+![example output](images/example-output.png)
 
 The agent provides:
 
@@ -177,43 +204,28 @@ The agent can automatically generate and email comprehensive daily reports featu
 
 ![Daily Market Report Example](assets/daily-market-report.png)
 
-## Platform Benefits
+## Why Xpander.ai?
 
-Using Xpander.ai platform provides:
+**Focus on your agent logic, not infrastructure.** Xpander provides everything you need to run production-grade agents in the cloud:
 
-- **Storage**: Persistent state and conversation history
-- **Event Management**: Real-time event handling and webhooks
-- **Task Management**: Long-running background task execution
-- **Monitoring**: Built-in metrics, logging, and performance tracking
-- **Scaling**: Automatic scaling for high-volume deployments
-- **API Access**: RESTful API for integration with other services
+### Zero Infrastructure Hassle
 
-## Development Guide
+Deploy your agent code and let Xpander handle:
 
-### Code Style
+- **Serverless Execution**: No servers to manage, scale automatically with demand
+- **Built-in Storage**: Persistent state, conversation history, and agent memory
+- **Event System**: Real-time webhooks and event-driven workflows
+- **Task Queue**: Long-running background tasks with progress tracking
+- **Monitoring & Logs**: Full observability out of the box
+- **CI/CD Pipeline**: Deploy with a single command (`xpander agent deploy`)
 
-This project follows strict code quality standards:
+### Production-Ready Features
 
-- 2-space indentation (per project standards)
-- Single quotes for strings
-- Type annotations required
-- Black formatting
-- Flake8 compliant
-
-### Running Tests
-
-```bash
-source .venv/bin/activate
-flake8 xpander_handler.py
-mypy xpander_handler.py
-black --check xpander_handler.py
-```
-
-### Format Code
-
-```bash
-black xpander_handler.py
-```
+- **Multi-Model Support**: Switch between OpenAI, Anthropic, Fireworks, Google, and more
+- **API & Chat Interface**: REST API + built-in chat UI for testing
+- **Access Control**: Team management and API key security
+- **Cost Tracking**: Monitor token usage and costs per agent
+- **Self-Hosted Option**: Deploy on your own infrastructure if needed
 
 ## Contributing
 
