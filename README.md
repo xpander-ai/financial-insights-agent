@@ -98,32 +98,28 @@ npm install -g xpander-cli
 xpander login
 ```
 
-Then run the agent:
+Run the agent locally for testing:
 
 ```bash
-python xpander_handler.py
+xpander agent dev
 ```
 
-Or use the Xpander development server:
+### 5. Deploy to Xpander
+
+Deploy your code to replace the serverless template and run it in the cloud:
 
 ```bash
-xpander dev
+xpander agent deploy
 ```
 
-### 5. Test with Docker
+Your agent will be live and accessible via the Xpander platform!
+
+### Optional: Test with Docker
 
 ```bash
 docker build . -t financial-insights-agent
 docker run --env-file .env financial-insights-agent
 ```
-
-### 6. Deploy to Xpander
-
-```bash
-xpander deploy
-```
-
-Your agent will be live and accessible via the Xpander platform!
 
 ## Core Dependencies
 
