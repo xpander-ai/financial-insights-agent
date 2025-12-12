@@ -43,7 +43,7 @@ This agent leverages OpenAI's GPT-5.2 with high reasoning effort and the Alpha V
 - **Real-Time Market Data**: Direct integration with Alpha Vantage API via MCP
 - **Advanced AI Reasoning**: Uses OpenAI GPT-5.2 with high reasoning effort for in-depth analysis
 - **Comprehensive Analysis**: Technical indicators, fundamentals, trend analysis, and positioning
-- **Storage & Events**: Built-in state management and event handling via Xpander platform
+- **Storage & Events**: Built-in state management and event handling via xpander.ai platform
 - **Long-Running Tasks**: Support for background task execution and monitoring
 - **Async Operations**: High-performance async execution for concurrent data fetching
 
@@ -71,10 +71,10 @@ Ask this agent questions like:
 This agent uses:
 
 1. **Alpha Vantage MCP**: Provides real-time and historical market data via Model Context Protocol
-2. **Xpander Platform**: Handles storage, events, and task management for long-running operations
+2. **xpander.ai Platform**: Handles storage, events, and task management for long-running operations
 3. **OpenAI GPT-5.2**: High reasoning effort model for deep financial analysis
 4. **Agno Framework**: Agent orchestration and tool integration
-5. **Built-in Tools** (provided by Xpander):
+5. **Built-in Tools** (provided by xpander.ai):
    - **Send Email**: Automated email reports and notifications
    - **nano-banana**: Google's image generation model for creating custom financial charts and visualizations
    - **Code Interpreter**: Python execution for complex calculations
@@ -101,10 +101,10 @@ This agent uses:
 ## Prerequisites
 
 - Python 3.12+
-- [Xpander CLI](https://www.npmjs.com/package/xpander-cli)
+- [xpander.ai CLI](https://www.npmjs.com/package/xpander-cli)
 - OpenAI API key (for GPT-5.2)
 - Alpha Vantage API key ([get free key](https://www.alphavantage.co/support/#api-key))
-- Xpander account ([sign up](https://app.xpander.ai))
+- xpander.ai account ([sign up](https://app.xpander.ai))
 
 ## Quick Start
 
@@ -129,7 +129,7 @@ cp .env.example .env
 Required environment variables:
 
 ```env
-# Xpander Platform (get from app.xpander.ai)
+# xpander.ai Platform (get from app.xpander.ai)
 XPANDER_API_KEY="your_xpander_api_key"
 XPANDER_ORGANIZATION_ID="your_org_id"
 XPANDER_AGENT_ID="your_agent_id"
@@ -141,13 +141,13 @@ ALPHAVANTAGE_API_KEY="your_alphavantage_key"
 OPENAI_API_KEY="your_openai_key"
 ```
 
-### 3. Load Template in Xpander
+### 3. Load Template in xpander.ai
 
-Visit the [template page](https://app.xpander.ai/templates/3787c581-4536-45b2-8ae9-a9ef9294ae02) and import it to your Xpander account. This will automatically set up the agent configuration.
+Visit the [template page](https://app.xpander.ai/templates/3787c581-4536-45b2-8ae9-a9ef9294ae02) and import it to your xpander.ai account. This will automatically set up the agent configuration.
 
 ### 4. Run Locally
 
-Install the Xpander CLI:
+Install the xpander.ai CLI:
 
 ```bash
 npm install -g xpander-cli
@@ -160,7 +160,7 @@ Run the agent locally for testing:
 xpander agent dev
 ```
 
-### 5. Deploy to Xpander
+### 5. Deploy to xpander.ai
 
 Deploy your code to replace the serverless template and run it in the cloud:
 
@@ -168,7 +168,7 @@ Deploy your code to replace the serverless template and run it in the cloud:
 xpander agent deploy
 ```
 
-Your agent will be live and accessible via the Xpander platform!
+Your agent will be live and accessible via the xpander.ai platform!
 
 ### Optional: Test with Docker
 
@@ -204,13 +204,13 @@ The agent can automatically generate and email comprehensive daily reports featu
 
 ![Daily Market Report Example](assets/daily-market-report.png)
 
-## Why Xpander.ai?
+## Why xpander.ai?
 
-**Focus on your agent logic, not infrastructure.** Xpander provides everything you need to run production-grade agents in the cloud:
+**Focus on your agent logic, not infrastructure.** xpander.ai provides everything you need to run production-grade agents in the cloud:
 
 ### Zero Infrastructure Hassle
 
-Deploy your agent code and let Xpander handle:
+Deploy your agent code and let xpander.ai handle:
 
 - **Serverless Execution**: No servers to manage, scale automatically with demand
 - **Built-in Storage**: Persistent state, conversation history, and agent memory
@@ -251,7 +251,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 Built with:
 
-- [Agno Framework](https://github.com/xpander-ai/agno) by Xpander.ai
+- [Agno Framework](https://github.com/xpander-ai/agno) by xpander.ai
 - [Alpha Vantage](https://www.alphavantage.co/) for financial data
 - [OpenAI GPT-5.2](https://openai.com/) for AI reasoning
-- [Xpander Platform](https://xpander.ai) for agent infrastructure
+- [xpander.ai Platform](https://xpander.ai) for agent infrastructure
