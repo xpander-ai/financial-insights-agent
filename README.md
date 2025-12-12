@@ -63,7 +63,7 @@ Ask this agent questions like:
 ### Additional Capabilities
 
 - **Daily Market Reports**: Automatically send email reports with market intelligence, watchlist performance, and momentum indicators
-- **Visual Content**: Generate custom financial charts and infographics using the nano-banana image generation tool
+- **Visual Content**: Generate custom financial charts and infographics using nano-banana (Google's image generation model, available as a built-in tool)
 - **Automated Notifications**: Schedule recurring analysis reports and alerts based on market conditions
 
 ## Architecture
@@ -74,13 +74,13 @@ This agent uses:
 2. **Xpander Platform**: Handles storage, events, and task management for long-running operations
 3. **OpenAI GPT-5.2**: High reasoning effort model for deep financial analysis
 4. **Agno Framework**: Agent orchestration and tool integration
-5. **Built-in Tools**:
+5. **Built-in Tools** (provided by Xpander):
    - **Send Email**: Automated email reports and notifications
-   - **[nano-banana](https://github.com/xpander-ai/nano-banana)**: AI image generation for custom charts and visualizations
+   - **nano-banana**: Google's image generation model for creating custom financial charts and visualizations
    - **Code Interpreter**: Python execution for complex calculations
    - **Sleep**: Scheduled tasks and delayed operations
 
-Use cases:
+**nano-banana use cases:**
 
 - Generate custom stock charts with technical indicators
 - Create infographics for earnings reports
